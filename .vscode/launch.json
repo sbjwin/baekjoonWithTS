@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "현재 TypeScript 파일 디버깅",
+      "runtimeExecutable": "${workspaceFolder}/node_modules/.bin/tsx.cmd",
+      "runtimeArgs": ["${file}"],
+      "skipFiles": ["<node_internals>/**"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
