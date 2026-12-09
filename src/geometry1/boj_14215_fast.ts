@@ -1,8 +1,8 @@
 /*
-9640	44	2	TypeScript / 수정	480
-memory: 9640 KB
-time: 44 ms
-size: 480 B
+9516	46	2	TypeScript / 수정	278
+memory: 9516 KB
+time: 46 ms
+size: 278 B
 */
 
 const fs = require('fs');
